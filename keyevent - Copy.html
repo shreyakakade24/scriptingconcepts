@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Key Event</title>
+</head>
+<body onkeydown="keyPressed()">
+
+<input type="text" id="t" onkeyup="count()">
+
+<p id="c">Characters: 0</p>
+
+<script>
+function count(){
+    let x = document.getElementById("t").value;
+    document.getElementById("c").innerHTML =
+    "Characters: " + x.length;
+}
+
+function keyPressed(){
+    document.body.style.backgroundColor = "lightblue";
+}
+</script>
+
+</body>
+</html>
